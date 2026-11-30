@@ -254,7 +254,7 @@ Fuck me, oh, cheree.
 
 <!-- block -->
 
-I can't stand it, 
+I can't stand it,  
 The denim fabric's  
 Contact with my cock.  
 In paradise   
@@ -497,7 +497,7 @@ Bataille’s *Eroticism*
 Ecstatic in *Minuit Double*,  
 Inorganic and indifferent in *2001 Modern Classics*,  
 Asia Argento,  
-But that’s corny,
+But that’s corny,  
 
 <!-- block -->
 
