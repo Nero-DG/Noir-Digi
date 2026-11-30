@@ -41,6 +41,8 @@ const { Content } = await render(poem);
     if (poemContent) {
       const isBlockMarker = (node: Node) =>
         node.nodeType === Node.COMMENT_NODE && node.textContent?.trim().toLowerCase() === 'block';
+      const isSpaceMarker = (node: Node) =>
+        node.nodeType === Node.COMMENT_NODE && node.textContent?.trim().toLowerCase() === 'space';
 
       const commentWalker = document.createTreeWalker(poemContent, NodeFilter.SHOW_COMMENT);
       let hasManualMarkers = false;
@@ -93,9 +95,21 @@ const { Content } = await render(poem);
         lineIndex += 1;
       };
 
+      const appendEmptyLine = () => {
+        flushSegment();
+        appendSpatialLineBreak();
+        flow.append(document.createElement('br'));
+        lineIndex += 1;
+      };
+
       const appendNode = (node: Node) => {
         if (isBlockMarker(node)) {
           nextBlock();
+          return;
+        }
+
+        if (isSpaceMarker(node)) {
+          appendEmptyLine();
           return;
         }
 
@@ -126,6 +140,11 @@ const { Content } = await render(poem);
         if (isBlockMarker(node)) {
           nextBlock();
           appendSpatialLineBreak();
+          return;
+        }
+
+        if (isSpaceMarker(node)) {
+          appendEmptyLine();
           return;
         }
 
