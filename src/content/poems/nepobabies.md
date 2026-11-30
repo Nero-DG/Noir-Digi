@@ -1,7 +1,7 @@
 ---    
 title: "The nepo-babies"   
 excerpt: "I love them but I hate them"  
-date: 2026-30-11  
+date: 2026-11-30  
 location: "N3R0 DG"  
 ---    
 
