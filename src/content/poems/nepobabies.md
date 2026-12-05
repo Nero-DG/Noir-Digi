@@ -104,7 +104,7 @@ Only that could make me feel alright,
 <!-- space -->
   
 I’ve been seduced into believing  
-In the trans-sexual semiotic order  
+In the meta-sexual semiotic order  
 Defined by the desire-circuit closure   
 Of the nepo-babies,  
   
