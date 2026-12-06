@@ -10,7 +10,7 @@ location: "N3R0 DG"
 The nepo-babies,  
 They are basically semi-gods,  
 They are ephemeral shooting stars  
-Which tangency can be felt only from afar,  
+Which tangency can be felt only from afar. 
   
 <!-- block -->
 <!-- space -->
@@ -18,7 +18,7 @@ Which tangency can be felt only from afar,
 The nepo-babies,  
 They are cool and stylish,  
 They are skinny and rich,  
-They are ever too out of reach,  
+They are ever too out of reach. 
   
 <!-- block -->
 <!-- space -->
@@ -56,7 +56,7 @@ And their legs… They seem infinite.
 <!-- space -->
   
 They are so heroin chic,  
-The nepo-babies,  
+The nepo-babies.  
 They look so sick,  
 (They actually look sick),  
   
@@ -96,9 +96,9 @@ But I want to bite their lips,
 <!-- space -->
   
 Black shades worn at night,  
-That’s a nepo-baby.  
-I too wear black shades at night.  
-Only that could make me feel alright,  
+Yeah, that’s a nepo-baby.  
+I too wear black shades at night,  
+Only that could make me feel alright... 
   
 <!-- block -->
 <!-- space -->
