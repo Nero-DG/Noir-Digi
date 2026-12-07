@@ -193,7 +193,7 @@ Or an anti-hero really…
 What's the most alien form of intimacy?  
 But that of a transcendent otherness,  
 An echo-chamber to the resonating  
-  Of its own name,  
+Of its own name,  
 An uncypherable calling.  
   
 <!-- block -->  
@@ -202,6 +202,7 @@ What's the gesture in barely taking any?
 But a becoming-a-sediment.  
 Fossilise me baby…  
 I want to convey my archeological punk to the aeons of futurities,  
+And the almost nothing transported to the horizon of eternity,  
 I want to infect local isolated fragments of the very much of the total of the everything.  
   
 <!-- block -->  
@@ -321,14 +322,15 @@ But an inverted becoming.
 What's an infinitesimal punkness?  
 But a petit-bourgeois mimesis,  
 But the fixed-point of a near failure,  
-But the edging of a phase transition,  
-But my ex said my poetry was boring,  
+But the edging of a phase transition, 
+But my ex said my poetry was boring, 
 Which might as well be right,  
 But a clinamen,  
-But a negative exhaustion of possibilities,  
+But a negative exhaustion of all possibilities,  
+But a megalomania of insignificance,  
 But a symbolic circumcision,  
-We once randomly got this rare book for a friend,  
-And cut it open to remove it from the sphere of commodity,  
+And we once randomly got this rare book for a friend,  
+Cut it open slightly to remove it from the sphere of commodity,  
 As an accident,  
 Without affecting its functionality really,  
 I guess you could somehow call it infinitesimal punk,  
