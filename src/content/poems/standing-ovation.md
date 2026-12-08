@@ -205,6 +205,7 @@ So the reason why I can before all not stand all the Hedi people is because
 Their skeletal sex-appeal embodies this intertwining the most.  
 
 <!-- block -->
+
 I can’t stand the mineral-becoming,  
 The becoming-a-mineral,  
 The tangential siltation,   
@@ -223,10 +224,15 @@ Her apparition is somehow projected on my computer.
 It is too uneasy of a vision,  
 I cannot stand it.  
 
+<!-- block -->
+
+I can’t stand Sylvère Lotringer smuggling counterfeited concepts across the Atlantic,  
+And Chris Kraus loving Dick,  
 
 <!-- block -->
 
-I can't stand the Cobra snake's party shoots, indie sleeze,  
+I can't stand the Cobra snake's party shoots,  
+Indie sleeze,  
 Something makes me really depressed about them,  
 I think it's the recursion of fame and party  
 Folding back on one another,  
