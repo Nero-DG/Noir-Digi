@@ -637,7 +637,8 @@ Virtuality.
 
 <!-- block -->
 
-I can’t stand Daniel Darc’s ambiguity,  
+I can’t stand Daniel Darc’s ambiguity, 
+And he can’t stand Nijinsky...  
 I can’t stand Jenny Holtzer  
 Because in *Inflammatory Essays* she wants to put young good-looking girls behind 2-way mirrors so they touch themselves for everyone to go crazy.  
 
