@@ -136,7 +136,7 @@ By a cultural residual expending far beyond,
 That of the unliving,  
 Of the unwilling,  
 Of the unborn,  
-Of the unborned,  
+Of the unheard,  
 Of the unmet,  
 Of the unmeant.  
   
@@ -198,6 +198,6 @@ And so I did.
   
 I don’t care so much anymore,  
 I wish I did,  
-So I somehow do. 
+I somehow do. 
       
       
