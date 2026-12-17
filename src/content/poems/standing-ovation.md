@@ -232,7 +232,7 @@ And Chris Kraus loving Dick,
 <!-- block -->
 
 I can't stand the Cobra snake's party shoots,  
-Indie sleeze,  
+Indie sleaze,  
 Something makes me really depressed about them,  
 I think it's the recursion of fame and party  
 Folding back on one another,  
@@ -296,7 +296,7 @@ Paz de La Huerta in *Enter the Void*,
 I can’t stand alone…  
 I can’t stand Jean Genet,  
 I can’t stand *Sexy Boy*,  
-Shu Qi in *Millenium Mambo*,  
+Shu Qi in *Milennium Mambo*,  
 And to be fair, the luminescent display of anything.  
 
 <!-- block -->
@@ -539,6 +539,7 @@ There is just something about them
 That makes them different,  
 Maybe it is their literal oddness,  
 I could do with the 80s mostly, if not for the earlier works of Bret Easton Ellis and the Cure’s *Pornography*.  
+And I can't stand pornography either...  
 
 <!-- block -->
 
@@ -547,6 +548,7 @@ Or buy it or waste it,
 But mostly fuck it probably  
 And really I can't fucking stand it,  
 I probably could not stand fucking it either....  
+I've been fucking you and absolutely I could not stand it.  
 
 <!-- block -->
 
@@ -586,8 +588,8 @@ What can I do.
 <!-- block -->
 
 I can't stand the acid fragrance of semen,  
-Its irnoganic transparence,  
-Its metalic alterity,   
+Its inorganic transparence,  
+Its metallic alterity,   
 I don't really know,  
 I really don't know. 
 
@@ -719,7 +721,7 @@ Like they were some inverted skin.
 I can’t stand the injunction to relevance,  
 Fucking *Vice magazine*  
 Can suck my cock,   
-This is a metaphisical not a sociological critique,  
+This is a metaphysical not a sociological critique,  
 I can’t stand Laurie Anderson  
 Because Michel Reis is touching herself through the fabric of her robe against a jukebox  
 And Christopher Doyle is doing the cinematography.  
@@ -775,7 +777,7 @@ That’s to summarise basically.
 I can’t stand my own poetry most of the time when I read it  
 But that’s a good sign,  
 I feel.  
-Your cristaline distance,  
+Your crystaline distance,  
 I feel so fucking done for,  
 I can’t stand the qui-perd-gagne,  
 The seduction in loss,  
