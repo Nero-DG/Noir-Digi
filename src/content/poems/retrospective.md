@@ -9,7 +9,7 @@ As for the probable scenario
 Of an eventless continuation   
 Of everything,  
 I mostly don’t know,  
-I haven’t given it a think really.  
+I haven’t given it a tought really.  
 
 <!-- block -->
 
